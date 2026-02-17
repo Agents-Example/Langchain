@@ -1,0 +1,1 @@
+# MCP server (external integration)
