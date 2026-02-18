@@ -71,7 +71,7 @@ def get_comprehensive_agent_sync():
         ),
         store=memory_store,
         middleware=get_custom_middleware(use_decorators=True),
-        name="comprehensive",
+        name="comprehensive langchain",
     )
 
 
